@@ -1,0 +1,19 @@
+{
+  "stamp": "2026-11-19 06:52",
+  "phase": "1: analyzer + inventory",
+  "identity": "2*C_EM/|C_STR| = C_OX_UP/C_OX_DN = 215/287",
+  "note_215_574": "производная запись 215/574 структуры НЕ имеет — узор привязан к основной дроби",
+  "base_frequency": {
+    "N": 500,
+    "total": 76115,
+    "cross": 32,
+    "pct": 0.042,
+    "one_in": 2378,
+    "caveat": "наивная равномерная оценка, порядок величины"
+  },
+  "inventory": {
+    "be8": null,
+    "ac12": null,
+    "zero_result": true
+  }
+}
