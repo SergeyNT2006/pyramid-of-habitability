@@ -1,0 +1,64 @@
+to: meissner@hiskp.uni-bonn.de
+
+Subject: Sensitivity predictions for the Hoyle state and the 16O 0+ state (NLEFT check)
+
+
+Dear Professor Meißner,
+
+We are working on a phenomenological framework that relates the geometry
+of nuclear constraints relevant for carbon and oxygen production to the
+viability of carbon-based life. The framework is based on a quantum
+cellular automaton (QCA) approach to separating emergent structure from
+contingent parameters, developed in our earlier work:
+
+    Sergey A. Inozemtsev, “QCA Structure & Data — framework for separating
+    emergent structure and contingent parameters”,
+    Zenodo, 2026. DOI: 10.5281/zenodo.24144167
+    (code and data: https://github.com/SergeyNT2006/qca-structure-data)
+
+The framework itself is described in the referenced work. The two
+predictions below are new results of its ongoing extension, and their
+derivation is given in a brief note (2–3 pages), which I would be
+happy to send upon request.
+
+1. For the Hoyle state, our framework predicts the magnitude of the
+sensitivity of its resonance energy — defined, as in your work,
+relative to the 3α threshold — to the pion mass:
+
+    |Q_q(ε_H)| ≈ 5 MeV,
+
+where Q_q is defined, as in your work, as the linear sensitivity of
+the Hoyle-state resonance energy to a fractional change in the light
+quark mass, and M_π is used as a proxy for the light quark mass via
+the GMOR relation. In terms of the pion-mass slope, this corresponds
+to |∂ε_H/∂M_π| ≈ 0.08 (MeV per MeV).
+
+We note that our framework constrains the magnitude of this
+sensitivity but does not by itself fix its sign. We would therefore
+be very interested to know the sign and magnitude of ∂E_R/∂M_π
+implied by your current NNLO analysis (PRL 110, 112502 (2013);
+EPJ A 49, 82 (2013); EPJ A 56, 89 (2020)), in particular as implied
+by your current values of Ā_s and Ā_t.
+
+2. For the 0+ state at 7.1187 MeV in 16O (the Hoyle-analogue state
+relevant for the 12C(α,γ)16O reaction), we predict the ratio of the
+electromagnetic and quark-mass sensitivities:
+
+    Q_em^O / |Q_q^O| ≈ 1.5
+
+with the same convention for Q_em and Q_q as in your publications
+(linear sensitivities to fractional changes in α_em and the light
+quark mass, respectively).
+
+To our knowledge, direct calculations of these two derivatives for
+the 7.1187 MeV 0+ state in 16O have not yet been published. We would
+be grateful if you could comment on whether such a calculation is
+feasible — or already available — within the current NLEFT framework.
+
+We would appreciate any brief comment, even if the answer is simply
+that such a calculation is not currently feasible.
+
+With best regards,
+
+Sergey A. Inozemtsev
+Independent Researchersinozemez@gmail.com

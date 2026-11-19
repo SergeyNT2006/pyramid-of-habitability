@@ -1,0 +1,11 @@
+# legacy: архивы, черновики, переписка — в репозиторий не входит
+legacy/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# система
+.DS_Store
+Thumbs.db
