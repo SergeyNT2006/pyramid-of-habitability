@@ -1,0 +1,17 @@
+{
+  "stamp": "2026-11-19 06:18",
+  "prediction": "430/287",
+  "hoyle": {
+    "Q_q_MeV": 5.443,
+    "dE_dMpi": 0.078,
+    "prl": {
+      "dE": 0.066,
+      "Q_q": 4.606
+    },
+    "epj": {
+      "dE": -0.549,
+      "Q_q": -38.312
+    }
+  },
+  "oxygen_comparison": null
+}
