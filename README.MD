@@ -37,14 +37,17 @@ the external cross-check against published refits of the Hoyle-state slope
 
 ## Status
 
+## Status
+
 - First paper (methodology): **under review**.
-- This part: **private repository**; public release (GitHub + open Zenodo
-  files) is planned only after the first paper's refereeing is complete, to
-  keep the correct order: method first, predictions second. The Zenodo
-  record above fixes the date and priority in the meantime.
-- The letter containing the predictions is **not included** in this
-  repository; it is cited in the document as a private communication
-  (November 2026).
+- This part: **public repository**, opened 2026-12-20 by the author's
+  decision — before refereeing of the first paper — to make the
+  pre-registered predictions (stamps 2026-11-19) publicly verifiable.
+- Zenodo deposit: DOI 10.5281/zenodo.25446814 (open access).
+- The letter containing the first prediction (∂ε_H/∂M_π = +0.078,
+  Q_q(ε_H) ≈ +5 MeV) is **not included** in this repository; it is cited
+  in the document as a private communication (November 2026).
+
 
 ## Protocol corrections in v2.0 (№16–18)
 
@@ -169,9 +172,12 @@ constants and seeds; sources of each figure are documented in its header.
 | 20.12.2026 | v2.0: пересчёт бюджета ошибок (№16–18), единый ноутбук (72 ячейки, чистый Run all) | история коммитов этого репозитория |
 | 20.12.2026 | Депонирование на Zenodo, файлы закрыты | DOI 10.5281/zenodo.25446814 |
 
-**Статус:** репозиторий приватный до завершения рецензирования первой
-статьи. Письмо с предсказаниями в репозиторий **не входит** (частная
-переписка, ноябрь 2026) — в документе цитируется как private communication.
+**Статус:** репозиторий публичный, открыт 20.12.2026 по решению автора —
+до завершения рецензирования первой статьи, чтобы пре-регистрация
+(штампы 2026-11-19) стала публично проверяемой. Zenodo:
+DOI 10.5281/zenodo.25446814 (открытый доступ). Письмо с первым
+предсказанием в репозиторий **не входит** (частная переписка, ноябрь 2026).
+
 
 ## Протокольные исправления v2.0 (№16–18)
 
