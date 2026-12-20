@@ -1,8 +1,7 @@
 # License for documents and figures
 
-The contents of `docs/` and `figures/` — including
-`pyramid_of_habitability.md`, `PROJECT_STATUS.md`, `RESULTS_GEOMETRY.md`
-and all image files — are licensed under the
+The contents of `docs/` (`pyramid_of_habitability_v2.md`,
+`PROJECT_STATUS.md`) and all files in `figures/` are licensed under the
 **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
 
 Full license text: https://creativecommons.org/licenses/by/4.0/
